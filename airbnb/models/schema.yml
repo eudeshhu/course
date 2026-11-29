@@ -31,6 +31,7 @@ models:
           - positive_values
 
   - name: dim_hosts_cleansed
+    description: Dimension (cleansed) describing hosts offering the particular listings
     columns:
       - name: host_id
         data_tests:
@@ -42,6 +43,7 @@ models:
           - not_null
 
       - name: is_superhost
+        description: Has some more listings than other hosts
         data_tests:
           - accepted_values:
               arguments:
